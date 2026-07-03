@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>申请材料追踪 · Application Checklist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 背景层：港大孔庆荧楼 -->
+  <div class="bg-layer"></div>
+  <div class="bg-overlay"></div>
+
+  <main class="container">
+    <header class="hero">
+      <h1>申请材料追踪</h1>
+      <p class="subtitle">Application Checklist · 逐项准备，从容递交</p>
+      <div class="overall-progress">
+        <div class="progress-bar"><div id="overallFill" class="progress-fill"></div></div>
+        <span id="overallText" class="progress-text">0%</span>
+      </div>
+    </header>
+
+    <!-- 学校卡片：点区块展开该学校的待办清单 -->
+    <section id="schoolGrid" class="school-grid" aria-label="学校列表"></section>
+
+    <!-- 操作 -->
+    <div class="actions">
+      <button id="addSchoolBtn" class="btn btn-ghost">＋ 添加学校</button>
+      <button id="resetBtn" class="btn btn-ghost btn-danger">重置进度</button>
+    </div>
+
+    <footer class="foot">
+      点学校区块展开 / 收起待办清单；点材料左侧徽章切换状态：待办 → 进行中 → 已完成 → 等待。进度自动保存在本浏览器。
+    </footer>
+  </main>
+
+  <!-- 弹窗 -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
